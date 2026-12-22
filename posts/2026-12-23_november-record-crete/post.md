@@ -1,7 +1,7 @@
 # A record November for the planet, a warm but not exceptional one for Crete
 
 - Category: Field news
-- Planned: Tue 2026-12-22, 10:00 Athens time, on LinkedIn, X and Bluesky
+- Planned: Wed 2026-12-23, 10:00 Athens time (moved from Tue 22 Dec), on LinkedIn, X and Bluesky
 - Language: EN; LinkedIn also in Greek; the lab's LinkedIn page is tagged
 - Image: image.png (made by figure.py, data from fetch.py)
 - Approved by: PI and researcher on rotation
